@@ -140,4 +140,4 @@ AlertDrive is a mobile application designed to improve road safety by **providin
 
 ## Authors
 - **Nawang Dorjee**
-
+- **Harshit Patawari**
